@@ -1,0 +1,6 @@
+{
+  "name": "ARENA FITNESS — KPHB, Hyderabad",
+  "description": "A luxury boutique fitness club in KPHB Phase 3, Kukatpally, Hyderabad. Personal coaching, strength training, and sustainable member transformations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
